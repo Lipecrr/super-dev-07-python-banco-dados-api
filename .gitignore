@@ -1,0 +1,81 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ---- Virtual environments ----
+venv/
+.env/
+.venv/
+env/
+
+# ---- Environment variables ----
+*.env
+.env.*
+
+# ---- Bytecode ----
+*.pyo
+*.pyd
+
+# ---- Build / packaging ----
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ---- PyInstaller ----
+*.manifest
+*.spec
+
+# ---- Unit test / coverage ----
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+pytest_cache/
+nosetests.xml
+coverage.xml
+
+# ---- FastAPI / Uvicorn ----
+# (logs gerados pelo servidor)
+*.log
+
+# ---- Editor / IDE ----
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ---- OS files ----
+.DS_Store
+Thumbs.db
+
+# ---- Docker ----
+docker-compose.override.yml
+docker-data/
+
+# ---- Poetry ----
+poetry.lock
+# (Se quiser versionar o lockfile, remova a linha acima)
+
+# ---- Mypy ----
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# ---- Ruff / Flake8 ----
+.ruff_cache/
+.flake8
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
