@@ -63,3 +63,56 @@ def concatenar_nome(nome: str, sobrenome: str):
         "nomeCompleto": nome_completo,
     }
 
+
+@app.get("/pessoa/calcular-ano-nascimento")
+def calcular_ano_nascimento(idade: int):
+    ano_nascimento = 2025 - idade
+    return {
+        "ano_nascimento": ano_nascimento,
+    }
+
+
+@app.get("/pessoa/imc")
+def calcular_imc(altura: float, peso: float):
+    imc = peso / (altura * altura)
+
+    if imc < 18.5:
+        status = "Magreza"
+        return {
+        "peso": peso,
+        "altura": altura,
+        "imc": imc,
+        "status": status,
+    }
+    elif imc >= 18.5 and imc <= 24.9:
+        status = "Normal"
+        return {
+        "peso": peso,
+        "altura": altura,
+        "imc": imc,
+        "status": status,
+    }
+    elif imc >= 25 and imc <= 29.9:
+        status = "Sobrepeso"
+        return {
+        "peso": peso,
+        "altura": altura,
+        "imc": imc,
+        "status": status,
+    }
+    elif imc >= 30 and imc <= 34.9:
+        status = "Obesidade Grau I"
+        return {
+        "peso": peso,
+        "altura": altura,
+        "imc": imc,
+        "status": status,
+    }
+    elif imc >= 40:
+        status = "Obesidade Grau III (mórbida)"
+        return {
+        "peso": peso,
+        "altura": altura,
+        "imc": imc,
+        "status": status,
+    }
